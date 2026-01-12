@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>יוליה רודנקו - אודותיי</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            color: #333;
+            line-height: 1.6;
+            transition: background 0.4s, color 0.4s;
+        }
+
+        body.dark {
+            background: #121212;
+            color: #e0e0e0;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        body.dark .card {
+            background: #1e1e1e;
+        }
+
+        .card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h1, h2 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        body.dark h1,
+        body.dark h2 {
+            color: #f1f1f1;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: inside disc;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 14px;
+            transition: transform 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.07);
+        }
+
+        .image-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .image-grid img {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #2c3e50;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #e74c3c;
+            transform: translateY(-2px);
+        }
+
+        /* Progress Bar */
+        #progressBar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 5px;
+            background: #e74c3c;
+            width: 0%;
+            z-index: 999;
+        }
+
+        /* Scroll Top */
+        #topBtn {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            background: #2c3e50;
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            font-size: 16px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        #topBtn:hover {
+            background: #e74c3c;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="progressBar"></div>
+
+<main>
+
+    <div class="card">
+        <h1>קצת עלי</h1>
+        <p>
+            אני אדם סקרן, עם חשיבה אנליטית, גישה פרקטית ויכולת לראות את התמונה הגדולה והפרטים הקטנים יחד.
+            אוהבת ללמוד, לשפר תהליכים ולעבוד בצורה מסודרת ומדויקת – עם מקום להומור כשאפשר.
+        </p>
+    </div>
+
+    <div class="card image-grid">
+        <img src="img/image-01.jpg" alt="תמונה 1">
+        <img src="img/image-02.jpg" alt="תמונה 2">
+    </div>
+
+    <div class="card">
+        <h2>מה חשוב לי</h2>
+        <ul>
+            <li>תקשורת ברורה וכנה</li>
+            <li>למידה והתפתחות מתמדת</li>
+            <li>אחריות אישית ומקצועיות</li>
+            <li>איזון בין עבודה לחיים</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>תחביבים</h2>
+        <ul>
+            <li>למידה עצמאית וחקירה</li>
+            <li>סידור, ארגון ושיפור</li>
+            <li>ספורט ותנועה</li>
+            <li>שיחות עומק וקפה טוב</li>
+        </ul>
+    </div>
+
+    <div class="card image-grid">
+        <img src="img/image-03.jpg" alt="תמונה 3">
+        <img src="img/image-04.jpg" alt="תמונה 4">
+    </div>
+
+    <div class="card">
+        <h2>איפה אני רואה את עצמי בעוד 5 שנים</h2>
+        <p>
+            בודקת תוכנה מקצועית, עם ניסיון, ביטחון וכלים מתקדמים.
+            חלק מצוות חזק, תורמת לאיכות המוצר וממשיכה להתפתח בעולם הטכנולוגי.
+        </p>
+    </div>
+
+    <div class="card" style="text-align:center;">
+        <a href="https://www.facebook.com/Yuliarudenko0402/?locale=he_IL"
+           class="btn"
+           target="_blank"
+           title="מעבר לפרופיל פייסבוק">
+            פייסבוק שלי <i class="fab fa-facebook-f"></i>
+        </a>
+        <br><br>
+        <button id="darkToggle" class="btn">🌙 מצב כהה</button>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 | יוליה רודנקו
+</footer>
+
+<button id="topBtn"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+    // Cards animation
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+    }, { threshold: 0.2 });
+    cards.forEach(card => observer.observe(card));
+
+    // Scroll progress
+    window.addEventListener("scroll", () => {
+        const scrollTop = document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        document.getElementById("progressBar").style.width =
+            (scrollTop / height) * 100 + "%";
+    });
+
+    // Scroll to top
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = () => {
+        topBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    };
+    topBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Dark mode
+    document.getElementById("darkToggle").onclick = () => {
+        document.body.classList.toggle("dark");
+    };
+</script>
+
+</body>
+</html>
+
